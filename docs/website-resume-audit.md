@@ -28,7 +28,7 @@ Audit date: October 14, 2026. Scope: the local Next.js website and its public pa
 | LinkedIn | linkedin.com/in/adga | Matches both resumes; retained. |
 | Location | America/Indiana/West Lafayette in header; America/Indianapolis on About | Displays West Lafayette, Indiana in the footer and About page. Header now contains the profile/contact links at the user's request. Time display retains a separate valid IANA timezone. This identifies the university location; current residence is not independently established by the resumes. |
 | Spoken languages | English, Hindi, French | Retained as existing website information; proficiency is not stated in either resume. |
-| X account | x.com/ad_06_ga | Retained as existing website information; neither resume supplies this account. |
+| X account | x.com/hiadgan | Retained as existing website information; neither resume supplies this account. |
 | Home description | Generic keywords including Open Source | Replaced with degree, graduation, and experience supported by the resumes. |
 | Featured-project label | Recent project | Changed to Featured project, so the selected project does not imply recency. |
 | Social preview | Template image showing Selene Yu, Design Engineer | Uses the existing dynamic OG generator with Aditya's name, role, avatar, and page title. No new visual design was created. |

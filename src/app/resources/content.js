@@ -39,7 +39,7 @@ const social = [
   {
     name: "X",
     icon: "x",
-    link: "https://x.com/ad_06_ga",
+    link: "https://x.com/hiadgan",
   },
   {
     name: "Email",
