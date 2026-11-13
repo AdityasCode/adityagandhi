@@ -10,6 +10,7 @@ import styles from "@/components/Header.module.scss";
 import { routes, display } from "@/app/resources";
 import { person, social, about, blog, work, gallery, resume } from "@/app/resources/content";
 import { ThemeToggle } from "./ThemeToggle";
+import { ReelsLauncher } from "./reels/ReelsMode";
 
 type TimeDisplayProps = {
   timeZone: string;
@@ -62,7 +63,7 @@ export const Header = () => {
         horizontal="center"
         data-border="rounded"
       >
-        <Flex className={styles.socialSlot} paddingLeft="12" fillWidth vertical="center">
+        <Flex className={styles.socialSlot} paddingLeft="12" fillWidth vertical="center" gap="8">
           <Flex className={styles.socialLinks} as="nav" aria-label="Profile and contact links" gap="16">
             {social.map((item) => item.link && (
               <IconButton
@@ -75,6 +76,9 @@ export const Header = () => {
                 variant="ghost"
               />
             ))}
+          </Flex>
+          <Flex show="s">
+            <ReelsLauncher label="scroll it instead?" />
           </Flex>
         </Flex>
         <Flex fillWidth horizontal="center">
@@ -199,6 +203,9 @@ export const Header = () => {
             textVariant="body-default-s"
             gap="20"
           >
+            <Flex hide="s">
+              <ReelsLauncher />
+            </Flex>
             <Flex hide="s">{display.time && <TimeDisplay timeZone={person.location} />}</Flex>
           </Flex>
         </Flex>
